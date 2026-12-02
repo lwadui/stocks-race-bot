@@ -1,0 +1,1 @@
+Temporary placeholder file created only to reveal the About editor on an empty repository. It will be deleted after the About section is set.
